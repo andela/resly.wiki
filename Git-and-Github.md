@@ -1,0 +1,37 @@
+# Git Workflow
+Here is a summary of our Git Workflow, which is a slight modification of [the workflow described here](http://nvie.com/posts/a-successful-git-branching-model/)
+
+You create a feature branch:
+```
+$ git checkout -b myfeature develop
+Switched to a new branch "feature/myfeature"
+```
+
+Push the feature branch to remote once completed, and the branch will be created on the remote (origin) i.e. our Github repo.
+```
+$ git push origin feature/myfeature
+```
+
+Go to Github and send a pull request  (against the `develop` branch) describing the changes you've been (summary of all the commits).
+
+Once the changes have been made, you can now delete the feature branch:
+(a) On Remote:
+```
+$ git push origin --delete feature/myfeature
+```
+(b) And, on Local:
+```
+git branch --delete feature/myfeature
+```
+
+# Naming of the Branches
+We will mainly have the following branches:
+
+- `master` branch
+- `develop` branch
+- _Feature branches_, which will adopt the naming convention `feature/<feature-name>`
+- _Hot Fix branches_, which will adopt the naming convention `hotfix-<issue-number>`
+
+# Commit Messages
+- Most, if not all commit messages should have a subject and a body
+- Make reference to the _Github issue number_ and _Pivotal Tracker Story ID_ in the body of the commit message.
