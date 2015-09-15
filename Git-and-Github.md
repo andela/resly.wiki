@@ -32,6 +32,6 @@ We will mainly have the following branches:
 - _Feature branches_, which will adopt the naming convention `feature/<feature-name>`
 - _Hot Fix branches_, which will adopt the naming convention `hotfix-<issue-number>`
 
-# Commit Messages
+## Commit Messages
 - Most, if not all commit messages should have a subject and a body
 - Make reference to the _Github issue number_ and _Pivotal Tracker Story ID_ in the body of the commit message.
