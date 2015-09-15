@@ -1,4 +1,4 @@
-# Git Workflow
+## Git Workflow
 Here is a summary of our Git Workflow, which is a slight modification of [the workflow described here](http://nvie.com/posts/a-successful-git-branching-model/)
 
 You create a feature branch:
@@ -24,7 +24,7 @@ $ git push origin --delete feature/myfeature
 git branch --delete feature/myfeature
 ```
 
-# Naming of the Branches
+## Naming of the Branches
 We will mainly have the following branches:
 
 - `master` branch
