@@ -3,7 +3,7 @@ Here is a summary of our Git Workflow, which is a slight modification of [the wo
 
 You create a feature branch:
 ```
-$ git checkout -b feature/myfeature
+$ git checkout -b feature/myfeature develop
 ```
 
 Push the feature branch to remote once completed, and the branch will be created on the remote (origin) i.e. our Github repo.
