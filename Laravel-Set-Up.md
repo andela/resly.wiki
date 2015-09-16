@@ -1,0 +1,17 @@
+- Download the composer using brew, 
+  - i.e. brew install composer
+- Download laravel installer using the composer,  
+  - i.e. composer global require "laravel/installer=~1.1"
+- Install laravel via homebrew,  
+  - i.e. brew install laravel
+- Add a path to laravel as:  
+  - export PATH=$PATH:~/.composer/vendor/bin
+- Create a new laravel directory as:  
+  - laravel new [name]  
+    - e.g. laravel new mouse
+- Create a new application key as:  
+  - php artisan key:generate
+- Change directory to the one with the app folder, then rename the app folder.  
+  - E.g. php artisan app:name tripped  
+     - tripped is the name of the application
+- Access the Homestead.yaml and host files and modify them to add the tripped application.
