@@ -11,7 +11,4 @@
     - e.g. laravel new mouse
 - Create a new application key as:  
   - php artisan key:generate
-- Change directory to the one with the app folder, then rename the app folder.  
-  - E.g. php artisan app:name tripped  
-     - tripped is the name of the application
 - Access the Homestead.yaml and host files and modify them to add the tripped application.
