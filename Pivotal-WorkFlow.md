@@ -11,4 +11,4 @@ We should all be working on Pivotal, and will no longer be using Github issues. 
 ```
 [Finishes #ID]
 ```
-where ID is the pivotal story id.  
+where ID is the pivotal story id.  However, _*if the task is not complete*_, you can still reference the story by having `[#ID]` as part of your commit body, e.g. `This is part of the tasks in story [#17878342]`
