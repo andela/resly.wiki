@@ -34,3 +34,13 @@ We will mainly have the following branches:
 ## Commit Messages
 - Most, if not all commit messages should have a subject and a body - see [these 5 tips of a good commit message](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message).
 - Make reference to the _Github issue number_ and _Pivotal Tracker Story ID_ in the body of the commit message.
+
+here is an example:
+
+```
+add README.md
+
+[Finishes #123456]
+
+this will allow people to know what our page is about
+```
