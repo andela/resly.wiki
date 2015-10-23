@@ -38,7 +38,7 @@ We will mainly have the following branches:
 here is an example:
 
 ```
-add README.md
+Add README.md
 
 [Finishes #123456]
 
@@ -47,7 +47,7 @@ this will allow people to know what our page is about
 OR, if the story is not complete, but you want to refer to the `story ID`:
 
 ```
-add README.md
+Add README.md
 
 Refers to [#123456]
 
