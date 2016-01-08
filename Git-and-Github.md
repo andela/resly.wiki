@@ -38,18 +38,14 @@ We will mainly have the following branches:
 here is an example:
 
 ```
-Add README.md
+[Finishes #123456] Add README.md
 
-[Finishes #123456]
-
-this will allow people to know what our page is about
+This will allow people to know what our page is about
 ```
 OR, if the story is not complete, but you want to refer to the `story ID`:
 
 ```
-Add README.md
+[#123456] Add README.md
 
-Refers to [#123456]
-
-this will allow people to know what our page is about
+This will allow people to know what our page is about
 ```
